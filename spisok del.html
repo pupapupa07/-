@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Список дел</title>
+</head>
+<body>
+    <div id="spisok-del">
+        <h1>{{header}}</h1>
+        <input v-model="header">
+    </div>
+    <script src="https://unpkg.com/vue@3"></script>
+    <script>
+       const spisokdel = Vue.createApp({
+            data(){
+                return{
+                    header: "Список дел"
+                }
+            }
+        })
+        .mount('#spisok-del')
+    </script>
+</body>
+</html>
